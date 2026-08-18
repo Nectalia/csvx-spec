@@ -5,6 +5,10 @@ CSVXは、CSVファイルの拡張フォーマットです。
 
 本リポジトリでは、CSVXの仕様書を管理します。
 
+## きっかけ・背景
+
+- [きっかけ](Motivation.md)
+
 ## 仕様書（最新）
 
 - [CSVX 仕様書 （日本語・正文）](specs/1/csvx-spec.ja.md)
@@ -26,10 +30,14 @@ CSVXは、CSVファイルの拡張フォーマットです。
 
 CSVX is an extension format for CSV.
 
-It was created with a simple idea in mind:
+It was created with a simple idea in mind:  
 **if your program needs metadata to parse a CSV file, the file should damn well tell you what that metadata is.**
 
 This repository contains the CSVX specifications.
+
+## Motivation
+
+- [Motivation](Motivation.md)
 
 ## Latest Specification
 
