@@ -5,14 +5,15 @@ CSVXは、CSVファイルの拡張フォーマットです。
 
 本リポジトリでは、CSVXの仕様書を管理します。
 
-## きっかけ・背景
-
-- [きっかけ](Motivation.md)
-
 ## 仕様書（最新）
 
 - [CSVX 仕様書 （日本語・正文）](specs/1/csvx-spec.ja.md)
 - [CSVX Specification （English Translation）](specs/1/csvx-spec.en.md)
+
+## ガイドラインとか
+
+- [仕様制定方針](SpecGuide.md)
+- [きっかけ・背景](Motivation.md)
 
 ## 言語について
 
@@ -35,14 +36,15 @@ It was created with a simple idea in mind:
 
 This repository contains the CSVX specifications.
 
-## Motivation
-
-- [Motivation](Motivation.md)
-
 ## Latest Specification
 
 - [CSVX Specification (Japanese, Authoritative)](specs/1/csvx-spec.ja.md)
 - [CSVX Specification (English Translation)](specs/1/csvx-spec.en.md)
+
+## Guidelines and Such
+
+- [Specification Authoring Guidelines](SpecGuide.md)
+- [Motivation](Motivation.md)
 
 ## Language
 
