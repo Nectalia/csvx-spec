@@ -12,6 +12,7 @@ CSVXは、CSVファイルの拡張フォーマットです。
 
 ## ガイドラインとか
 
+- [設計方針](DesignPolicy.md)
 - [仕様制定方針](SpecGuide.md)
 - [きっかけ・背景](Motivation.md)
 
@@ -43,6 +44,7 @@ This repository contains the CSVX specifications.
 
 ## Guidelines and Such
 
+- [Design Policy](DesignPolicy.md)
 - [Specification Authoring Guidelines](SpecGuide.md)
 - [Motivation](Motivation.md)
 
